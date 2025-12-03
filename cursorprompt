@@ -1,0 +1,8 @@
+I have a broken pricing card component. Please fix all layout/HTML/CSS bugs, improve accessibility, and refactor it into a reusable component.
+
+Tasks:
+1. Fix all layout issues (typos, unclosed tags, incorrect CSS like box-shdow).
+2. Make the design responsive and visually cleaner.
+3. Turn the component into a reusable PricingCard(title, price, features) structure.
+4. Output a clean “before vs after” comparison.
+5. Provide the final reusable code in a single file with a demo instance included.
